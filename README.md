@@ -72,7 +72,7 @@ From architecting event platforms and fintech applications to managing large-sca
       <code>Next.js</code> <code>Three.js</code> <code>AI Chatbot</code> <code>Vercel</code>
     </td>
     <td align="center" width="33%">
-      <a href="https://financial-debt.vercel.app" target="_blank">
+      <a href="https://debt-go-flow.vercel.app/" target="_blank">
         <img src="https://img.shields.io/badge/💰_DebtGoFlow-2E86C1?style=for-the-badge" />
       </a>
       <br/><br/>
