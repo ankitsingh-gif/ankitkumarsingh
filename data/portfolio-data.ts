@@ -123,7 +123,7 @@ export const projects: Project[] = [
   },
   {
     name: "DebtGoFlow — Financial Debt Tracker",
-    url: "https://financial-debt.vercel.app",
+    url: "https://debt-go-flow.vercel.app/",
     description:
       "A fintech web application designed to help users navigate complex multi-lender debt situations. Features multi-lender debt tracking, EMI cashflow waterfall projections, prioritized repayment strategies, lender negotiation scripts, and actionable step-by-step debt freedom plans.",
     techStack: [
