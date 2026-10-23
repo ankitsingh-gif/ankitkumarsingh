@@ -109,7 +109,7 @@ export const projects: Project[] = [
   {
     name: "DebtGoFlow",
     tagline: "Escape the debt spiral — one smart step at a time.",
-    url: "https://financial-debt.vercel.app",
+    url: "https://debt-go-flow.vercel.app/",
     description:
       "A clarity-first fintech web app that turns messy multi-lender debt into a clear, actionable repayment journey.",
     problem:
